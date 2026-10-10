@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <nav class="menu">
+            <ul class="menu-principal">
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="./pages/productos.html">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <a href="./index.html" class="header-logo">
+            <img src="./assets/img/logo.png"
+                 alt="Logo principal"
+                 class="logo">
+        </a>
+
+        <a href="#carrito" class="boton-carrito">
+            Carrito
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= PORTADA ================= -->
+        <section class="portada" id="inicio">
+
+            <!-- Reemplazar portada.jpg por la imagen que quieras utilizar -->
+            <img src="./assets/img/portada.png"
+                 alt="Nuestros productos personalizados"
+                 class="portada-img">
+
+
+        </section>
+
+        <!-- ================= PROMOCIONES ================= -->
+        <section class="promociones" id="promociones">
+
+            <h2>Promociones</h2>
+
+            <div class="promociones-grid">
+
+                <img src="./assets/img/promo1.png"
+                     alt="Primera promoción"
+                     loading="lazy">
+
+                <img src="./assets/img/promo2.png"
+                     alt="Segunda promoción"
+                     loading="lazy">
+
+            </div>
+
+        </section>
+
+        <!-- ================= PEDIDOS REALIZADOS ================= -->
+        <section class="pedidos-realizados" id="productos">
+
+
+            <div class="seccion-titulo">
+                <h1>Nuestros trabajos</h1>
+                <p>
+                    Algunos de los pedidos personalizados que realizamos
+                    para nuestros clientes.
+                </p>
+            </div>
+
+            <div class="pedidos-grid">
+
+                <article class="pedido-card">
+                    <img src="./assets/img/pedido1.jpg"
+                         alt="Pedido personalizado 1"
+                         loading="lazy">
+
+                    <div class="pedido-contenido">
+                        <h2>Pedido personalizado</h2>
+                        <p>
+                            Una creación hecha especialmente para nuestro
+                            cliente.
+                        </p>
+                        <blockquote>
+                            "¡Me encantó cómo quedó! Muy buena atención."
+                        </blockquote>
+                        <span class="cliente">Cliente Anónimo</span>
+                    </div>
+                </article>
+
+
+                <article class="pedido-card">
+                    <img src="./assets/img/pedido2.jpg"
+                         alt="Pedido personalizado 2"
+                         loading="lazy">
+
+                    <div class="pedido-contenido">
+                        <h2>Un diseño único</h2>
+                        <p>
+                            Personalizamos cada producto según las
+                            preferencias de nuestros clientes.
+                        </p>
+                        <blockquote>
+                            "Excelente calidad y muy lindo resultado."
+                        </blockquote>
+                        <span class="cliente">Cliente Anónimo</span>
+                    </div>
+                </article>
+
+
+                <article class="pedido-card">
+                    <img src="./assets/img/pedido3.jpg"
+                         alt="Pedido personalizado 3"
+                         loading="lazy">
+
+                    <div class="pedido-contenido">
+                        <h2>Otro de nuestros trabajos</h2>
+                        <p>
+                            Cada pedido es una nueva oportunidad para
+                            crear algo especial.
+                        </p>
+                        <blockquote>
+                            "Todo quedó tal como lo había pedido."
+                        </blockquote>
+                        <span class="cliente">Cliente Anónimo</span>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER Y CONTACTO ================= -->
+    <footer class="footer" id="contacto">
+
+        <div class="footer-info">
+
+            <a href="./index.html" class="footer-logo">
+                <img src="./assets/img/logo.png"
+                     alt="Logo principal"
+                     loading="lazy">
+            </a>
+
+            <p>Gracias por visitar nuestro emprendimiento.</p>
+            <p>Creamos productos personalizados para vos.</p>
+
+
+            <div class="redes-sociales">
+                <h2>Seguinos en nuestras redes</h2>
+
+                <a href="https://www.instagram.com/sublimaciones.lara/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visitar nuestro Instagram">
+                    <img src="./assets/img/ig.png"
+                        alt="Instagram"
+                        class="icono-instagram">
+                </a>
+            </div>
+
+
+            <div class="medios-contacto">
+                <h2>Contactanos</h2>
+
+
+                <p>WhatsApp: +54 9 1169 60 7525</p>
+            </div>
+
+        </div>
+
+
+        <div class="footer-formulario">
+
+            <h2>Envianos un mensaje</h2>
+
+            <p>
+                ¿Tenés alguna consulta o querés realizar un pedido?
+                Completá el formulario y escribinos.
+            </p>
+
+            <form class="form"
+                  action="https://formspree.io/f/xgaookpo"
+                  method="POST">
+
+                <label for="nombre">Nombre</label>
+                <input type="text"
+                       id="nombre"
+                       name="nombre"
+                       autocomplete="name"
+                       required>
+
+                <label for="email">Correo electrónico</label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       autocomplete="email"
+                       required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje"
+                          name="mensaje"
+                          rows="5"
+                          required></textarea>
+
+                <button class="btn" type="submit">
+                    Enviar mensaje
+                </button>
+
+            </form>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
