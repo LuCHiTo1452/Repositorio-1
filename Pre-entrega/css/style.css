@@ -1,26 +1,22 @@
 
-/* =========================
-   FUENTE Y COLORES
-========================= */
+/*FUENTE Y COLORES */
 
 @import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
 
 :root {
-    --color-principal: #F5B875;        /* Naranja suave */
-    --color-amarillo: #FFE778;         /* Amarillo pastel */
-    --color-secundario: #FFF5DF;       /* Crema cálido */
-    --color-fondo: #FFFEFA;            /* Casi blanco */
-    --color-texto: #49382B;            /* Marrón oscuro */
-    --color-texto-secundario: #806B58; /* Marrón suave */
-    --color-borde: #F0DFC5;            /* Beige claro */
+    --color-principal: #F5B875;      
+    --color-amarillo: #FFE778;       
+    --color-secundario: #FFF5DF;
+    --color-fondo: #FFFEFA;
+    --color-texto: #49382B;
+    --color-texto-secundario: #806B58; 
+    --color-borde: #F0DFC5;
     --color-sombra: rgba(100, 70, 35, 0.10);
-    --color-oscuro: #5A4030;           /* Marrón para el footer */
+    --color-oscuro: #5A4030;
 }
 
 
-/* =========================
-   ESTILOS GENERALES
-========================= */
+/*ESTILOS GENERALES*/
 
 * {
     box-sizing: border-box;
@@ -73,9 +69,7 @@ h2 {
 }
 
 
-/* =========================
-   ENCABEZADO Y MENÚ
-========================= */
+/*ENCABEZADO */
 
 .header {
     display: grid;
@@ -102,7 +96,7 @@ h2 {
     list-style: none;
 }
 
-/* Botones del menú con el estilo del carrito */
+/* Botones del menú */
 
 .menu-principal a {
     display: inline-block;
@@ -154,9 +148,7 @@ h2 {
 }
 
 
-/* =========================
-   PORTADA
-========================= */
+/* PORTADA*/
 
 .portada {
     width: 100%;
@@ -172,9 +164,7 @@ h2 {
 }
 
 
-/* =========================
-   PROMOCIONES
-========================= */
+/* PROMOCIONES */
 
 .promociones {
     padding: 55px 5%;
@@ -215,9 +205,7 @@ h2 {
 }
 
 
-/* =========================
-   TRABAJOS Y RESEÑAS
-========================= */
+/* RESEÑAS*/
 
 .pedidos-realizados {
     padding: 60px 5%;
@@ -238,8 +226,6 @@ h2 {
 .seccion-titulo p {
     color: var(--color-texto-secundario);
 }
-
-/* Grid para organizar las reseñas */
 
 .pedidos-grid {
     display: grid;
@@ -304,9 +290,7 @@ h2 {
 }
 
 
-/* =========================
-   CATÁLOGO
-========================= */
+/*  CATÁLOGO */
 
 .container-product {
     max-width: 1300px;
@@ -418,9 +402,7 @@ h2 {
 }
 
 
-/* =========================
-   PIE DE PÁGINA Y CONTACTO
-========================= */
+/*  PIE DE PÁGINA */
 
 .footer {
     display: grid;
@@ -464,8 +446,6 @@ h2 {
 .footer a:hover {
     color: #FFFFFF;
 }
-
-/* Ajustar el enlace del logo del footer al tamaño de la imagen */
 
 .footer a:has(img.logo) {
     display: inline-block;
@@ -538,8 +518,6 @@ h2 {
     background-color: #F0BD2F;
 }
 
-/* Redes sociales */
-
 .icono-instagram {
     width: 45px;
     height: 45px;
@@ -555,11 +533,6 @@ h2 {
     transform: scale(1.1);
 }
 
-
-/* =========================
-   TABLETS
-========================= */
-
 @media (max-width: 1000px) {
     .pedidos-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -573,11 +546,6 @@ h2 {
         height: 320px;
     }
 }
-
-
-/* =========================
-   CELULARES
-========================= */
 
 @media (max-width: 650px) {
     .header {
@@ -665,11 +633,6 @@ h2 {
         max-width: none;
     }
 }
-
-
-/* =========================
-   ACCESIBILIDAD
-========================= */
 
 @media (prefers-reduced-motion: reduce) {
     html {
