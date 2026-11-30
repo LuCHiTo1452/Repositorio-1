@@ -95,7 +95,7 @@ function showProducts(products) {
         fragment.appendChild(card);
     });
     productContainer.appendChild(fragment);
-}o
+}
 if (productContainer) {
     getProducts();
 }
