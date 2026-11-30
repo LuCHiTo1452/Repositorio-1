@@ -13,6 +13,8 @@
     --color-borde: #F0DFC5;
     --color-sombra: rgba(100, 70, 35, 0.10);
     --color-oscuro: #5A4030;
+    --shadow: 0 5px 15px var(--color-sombra);
+    --radius: 16px;
 }
 
 
@@ -645,5 +647,105 @@ h2 {
         transition-duration: 0.01ms !important;
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
+    }
+}
+
+/* CARRITO DE COMPRAS */
+
+.carrito-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 45px 5% 65px;
+}
+
+.carrito-container h1 {
+    margin-bottom: 30px;
+    text-align: center;
+    color: var(--color-oscuro);
+}
+
+.carrito-producto {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radius);
+    background-color: white;
+    box-shadow: var(--shadow);
+}
+
+.carrito-img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    background-color: var(--color-secundario);
+    border-radius: 10px;
+}
+
+.carrito-info {
+    flex: 1;
+}
+
+.carrito-info h2 {
+    color: var(--color-oscuro);
+    font-size: 1.2rem;
+}
+
+.carrito-cantidad {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.quantity-button,
+.remove-button,
+#checkout-button {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 20px;
+    background-color: var(--color-amarillo);
+    color: var(--color-oscuro);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.remove-button {
+    background-color: #F5B875;
+}
+
+.carrito-resumen {
+    margin-top: 30px;
+    padding: 25px;
+    text-align: right;
+    background-color: var(--color-secundario);
+    border-radius: var(--radius);
+}
+
+.carrito-resumen h2 {
+    margin-bottom: 20px;
+    color: var(--color-oscuro);
+}
+
+#checkout-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .carrito-producto {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .carrito-img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .carrito-resumen {
+        text-align: center;
     }
 }

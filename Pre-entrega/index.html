@@ -4,9 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-commerce</title>
+    <title>Sublimaciones Lara | Productos personalizados</title>
+
+    <meta
+        name="description"
+        content="Sublimaciones Lara: productos personalizados para regalar y disfrutar."
+    >
     <link rel="stylesheet" href="./css/style.css">
+
+    <script src="./js/script.js" defer></script>
 </head>
+
 
 <body>
 
@@ -27,7 +35,7 @@
                  class="logo">
         </a>
 
-        <a href="#carrito" class="boton-carrito">
+        <a href="./pages/shopping-cart.html" class="boton-carrito">
             Carrito
         </a>
 
@@ -39,7 +47,7 @@
         <!-- ~~~~~~~~~~~~~~~~~ PORTADA ~~~~~~~~~~~~~~~~~ -->
         <section class="portada" id="inicio">
 
-            <img src="./assets/img/portada.png"
+            <img src="./assets/img/portada2.png"
                  alt="Nuestros productos personalizados"
                  class="portada-img">
 
@@ -53,11 +61,11 @@
 
             <div class="promociones-grid">
 
-                <img src="./assets/img/promo1.png"
+                <img src="./assets/img/Promo3.png"
                      alt="Primera promoción"
                      loading="lazy">
 
-                <img src="./assets/img/promo2.png"
+                <img src="./assets/img/promo4.png"
                      alt="Segunda promoción"
                      loading="lazy">
 
@@ -190,35 +198,51 @@
                 Completá el formulario y escribinos.
             </p>
 
-            <form class="form"
-                  action="https://formspree.io/f/xgaookpo"
-                  method="POST">
+            
+                <form
+                    class="form"
+                    id="contact-form"
+                    action="https://formspree.io/f/xgaookpo"
+                    method="POST"
+                    novalidate
+                >
+                    <div>
+                        <label for="nombre">Nombre</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Tu nombre"
+                            required
+                        >
+                    </div>
 
-                <label for="nombre">Nombre</label>
-                <input type="text"
-                       id="nombre"
-                       name="nombre"
-                       autocomplete="name"
-                       required>
+                    <div>
+                        <label for="email">Correo electrónico</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="tu@email.com"
+                            required
+                        >
+                    </div>
 
-                <label for="email">Correo electrónico</label>
-                <input type="email"
-                       id="email"
-                       name="email"
-                       autocomplete="email"
-                       required>
+                    <div>
+                        <label for="mensaje">Mensaje</label>
+                        <textarea
+                            id="mensaje"
+                            name="mensaje"
+                            placeholder="Escribí tu consulta"
+                            required
+                        ></textarea>
+                    </div>
 
-                <label for="mensaje">Mensaje</label>
-                <textarea id="mensaje"
-                          name="mensaje"
-                          rows="5"
-                          required></textarea>
+                    <p id="form-message" role="status" aria-live="polite"></p>
 
-                <button class="btn" type="submit">
-                    Enviar mensaje
-                </button>
+                    <button type="submit">Enviar mensaje</button>
+                </form>
 
-            </form>
 
         </div>
 

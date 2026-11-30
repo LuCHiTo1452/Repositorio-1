@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "title": "Taza de cerámica",
+        "price": 10000,
+        "category": "Personalizable",
+        "description": "Taza de cerámica personalizable.",
+        "thumbnail": "../assets/img/taza.png"
+    },
+    {
+        "id": 2,
+        "title": "Jarro térmico",
+        "price": 8000,
+        "category": "Personalizable",
+        "description": "Jarro térmico personalizable.",
+        "thumbnail": "../assets/img/jarro.png"
+    },
+    {
+        "id": 3,
+        "title": "Vaso cervecero",
+        "price": 15000,
+        "category": "Personalizable",
+        "description": "Vaso cervecero personalizable.",
+        "thumbnail": "../assets/img/Vcer.png"
+    },
+    {
+        "id": 4,
+        "title": "Vaso cervecero 2",
+        "price": 15000,
+        "category": "Personalizable",
+        "description": "Vaso cervecero personalizable.",
+        "thumbnail": "../assets/img/Vcer2.png"
+    },
+    {
+        "id": 5,
+        "title": "Mouse pad",
+        "price": 5000,
+        "category": "Personalizable",
+        "description": "Mouse pad personalizable.",
+        "thumbnail": "../assets/img/pad.png"
+    },
+    {
+        "id": 6,
+        "title": "Termo pequeño",
+        "price": 25000,
+        "category": "Personalizable",
+        "description": "Termo pequeño personalizable.",
+        "thumbnail": "../assets/img/termo.png"
+    }
+]
